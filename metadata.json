@@ -1,0 +1,5 @@
+{
+  "name": "Verificador de Facturas DIAN con IA",
+  "description": "Solución para el Reto Kila. Valida facturas de importación (JSON, PDF, JPG, PNG) contra la normativa DIAN (Cartilla CT-COA-0124) y el Anexo 1, usando IA para análisis de datos, cálculos y referencias normativas.",
+  "requestFramePermissions": []
+}
